@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Editors / OS
+.vscode/
+.idea/
+*.local
+Thumbs.db
